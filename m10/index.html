@@ -105,12 +105,6 @@
     </details>
   </section>
 
-  <section id="teach" class="block">
-    <h2>Teach it</h2>
-    <p>If you can explain it simply, you understand it. Your text stays in this browser.</p>
-    <div class="teach-grid" id="teach-ui"></div>
-    <script type="application/json" id="teach-config">{"ask": "Your manager writes: \"Sign-ups fell 20% since yesterday's release. Roll back the redesign now.\" Which reply would you send?", "options": ["\"Rolling back now.\"", "\"Before we roll back, give me 30 minutes: I'll check sign-ups in the database against the dashboard, and whether the drop is on one platform or version. If tracking broke, a rollback won't help.\"", "\"Let's wait a month and see.\""], "best": 1, "ok": "It checks the data is real and narrows it down fast, without ignoring the problem.", "no": "The second one: check the data is real and find where the drop is, quickly, before acting.", "prompt": "Explain to a teammate how you'd investigate a sudden drop in a key metric.", "checks": [{"k": "real|tracking|database|data", "label": "Check the data is real"}, {"k": "when|change|release|campaign", "label": "Find when, and what changed"}, {"k": "segment|split|platform|country|where", "label": "Narrow down where"}, {"k": "mix|rate|simpson", "label": "Rate versus mix"}, {"k": "hypothes|test|confirm", "label": "Confirm before acting"}]}</script>
-  </section>
 
   <section id="check" class="block" style="border-bottom: 0">
     <h2>Mastery check</h2>
@@ -132,6 +126,8 @@
         <li><b>When a number drops:</b> is it real, when did it start, where is it, and is it rate or mix?</li>
       </ol>
     </div>
+
+    <div class="shelf-x"><h3>Expert shelf</h3><p>The best free material on this topic, picked so you can go deeper. Each one is from the people who know it best.</p><div class="xs"><a class="xr" href="https://www.twilio.com/docs/segment/protocols/tracking-plan/best-practices" target="_blank" rel="noopener"><span class="xk"><span>Docs</span><span class="t">15 min</span></span><b>Data Collection Best Practices</b><span class="who">Twilio Segment</span><p>Start with a small tracking plan of core events with rich properties.</p></a><a class="xr" href="https://segment.com/academy/collecting-data/naming-conventions-for-clean-data/" target="_blank" rel="noopener"><span class="xk"><span>Article</span><span class="t">10 min</span></span><b>Naming Conventions for Clean Data</b><span class="who">Twilio Segment Academy</span><p>The object-action naming rule, and why mixed names break analysis.</p></a><a class="xr" href="https://amplitude.com/blog/analytics-tracking-practices" target="_blank" rel="noopener"><span class="xk"><span>Article</span><span class="t">9 min</span></span><b>Best practices for analytics tracking</b><span class="who">Amplitude</span><p>Keeping a tracking plan healthy as the product changes.</p></a><a class="xr" href="https://amplitude.com/books/mastering-retention" target="_blank" rel="noopener"><span class="xk"><span>Playbook</span><span class="t">1 hour</span></span><b>Mastering Retention</b><span class="who">Amplitude</span><p>Turning event data into retention analysis, with worked examples.</p></a></div></div>
   </section>
 </main>
 

@@ -21,7 +21,7 @@ Everything is free, needs no sign-up, and works in the browser.
 
 ## How a station works
 
-Every station follows the same seven-step session:
+Every station follows the same six-step session:
 
 | Step | What you do | Time |
 | --- | --- | --- |
@@ -30,8 +30,9 @@ Every station follows the same seven-step session:
 | Cases | One product that got it right, one that got it wrong | 10 min |
 | Game | Make the calls yourself in an interactive scenario | 10 to 20 min |
 | Apply | Build a card for your own product: an outcome, a problem, a segment, a test plan | 15 min |
-| Teach | Pick the best explanation, then write your own in 280 characters | 10 min |
 | Check | Five questions, one at a time, plus a comparison with your warm-up | 10 min |
+
+Each station ends with an **Expert shelf**: four free resources from the people who know the topic best. Your progress is saved in your browser: finish each lesson, then pass the mastery check (4 of 5) or mark the station complete, and it gets a tick and counts towards the progress bar on the gym floor.
 
 ## The science behind it
 
@@ -41,7 +42,7 @@ The format is built on the study techniques with the strongest research behind t
 - **Retrieval practice:** testing yourself beats re-reading. That's the drills, games and mastery checks.
 - **Spacing and interleaving:** questions from earlier stations come back, mixed in, at later ones.
 - **Calibration:** rating your confidence, then comparing it with your results, trains you to notice what you don't know yet.
-- **Generation and teaching:** explaining an idea in your own words shows whether you really understand it.
+- **Generation:** writing your own answer in the Apply step shows whether you really understand it.
 
 Further reading: [Dunlosky et al., 2013, *Improving Students' Learning With Effective Learning Techniques*](https://doi.org/10.1177/1529100612453266) and [Donoghue and Hattie, 2021, *A Meta-Analysis of Ten Learning Techniques*](https://www.doi.org/10.3389/feduc.2021.581216).
 

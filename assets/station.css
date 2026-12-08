@@ -287,3 +287,19 @@ table.example th { font-size: 14px; color: var(--ink-3); font-weight: 600; }
 .donecard.pop .dc-badge { animation: dcpop .5s ease-out; }
 @keyframes dcpop { 0% { transform: scale(.4); } 70% { transform: scale(1.15); } 100% { transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { .donecard.pop .dc-badge { animation: none; } }
+
+/* ===== Expert shelf (max four, one row on desktop) ===== */
+.shelf-x { margin-top: 36px; }
+.shelf-x > h3 { font-size: 34px; font-weight: 700; }
+.shelf-x > p { margin: 6px 0 0; color: var(--ink-2); max-width: 62ch; }
+.xs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+@media (max-width: 960px) { .xs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .xs { grid-template-columns: minmax(0, 1fr); } }
+.xr { display: flex; flex-direction: column; gap: 6px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; text-decoration: none; color: var(--ink); transition: border-color .15s, box-shadow .15s; }
+.xr:hover, .xr:focus-visible { border-color: var(--petrol); box-shadow: 0 2px 0 var(--petrol); color: var(--ink); }
+.xr .xk { display: flex; gap: 8px; flex-wrap: wrap; font-size: 14px; font-weight: 600; }
+.xr .xk span { padding: 1px 8px; border-radius: 99px; background: var(--petrol-soft); color: var(--petrol); }
+.xr .xk span.t { background: var(--ground-2); color: var(--ink-2); }
+.xr b { font-family: var(--cond); font-size: 22px; line-height: 1.1; }
+.xr .who { font-size: 15px; color: var(--ink-3); }
+.xr p { margin: 0; color: var(--ink-2); font-size: 16px; }

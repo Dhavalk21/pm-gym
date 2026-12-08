@@ -105,12 +105,6 @@
     </details>
   </section>
 
-  <section id="teach" class="block">
-    <h2>Teach it</h2>
-    <p>If you can explain it simply, you understand it. Your text stays in this browser.</p>
-    <div class="teach-grid" id="teach-ui"></div>
-    <script type="application/json" id="teach-config">{"ask": "Your director says: \"The AI made a mistake in the demo. Can we make sure it never hallucinates?\" Which reply would you send?", "options": ["\"Yes, we'll add 'do not hallucinate' to the prompt.\"", "\"We can't promise zero, but we can make mistakes rare and low-impact: it answers only from our help articles, says 'I don't know' when nothing fits, and hands refunds to a person. We'll score it on 300 real questions before launch and after every change.\"", "\"Hallucinations are just how AI works. Nothing we can do.\""], "best": 1, "ok": "Honest about limits, specific about the safeguards, and measurable.", "no": "The second one: be honest that zero isn't possible, and show how you'll make errors rare, safe and measured.", "prompt": "Explain to a stakeholder how you'll know an AI assistant is good enough to launch.", "checks": [{"k": "real|test set|question|case", "label": "Real test cases"}, {"k": "criteria|rubric|good means|correct", "label": "Clear criteria"}, {"k": "bar|threshold|%", "label": "A launch bar"}, {"k": "source|ground|hallucin|don.t know|invent", "label": "Handles made-up answers"}, {"k": "every change|re-run|rerun|again|regress", "label": "Re-tests after changes"}]}</script>
-  </section>
 
   <section id="check" class="block" style="border-bottom: 0">
     <h2>Mastery check</h2>
@@ -132,6 +126,8 @@
         <li><b>Pick the cheapest, fastest model that clears the bar,</b> and check cost per user against revenue.</li>
       </ol>
     </div>
+
+    <div class="shelf-x"><h3>Expert shelf</h3><p>The best free material on this topic, picked so you can go deeper. Each one is from the people who know it best.</p><div class="xs"><a class="xr" href="https://hamel.dev/blog/posts/evals/" target="_blank" rel="noopener"><span class="xk"><span>Article</span><span class="t">30 min</span></span><b>Your AI Product Needs Evals</b><span class="who">Hamel Husain, March 2024</span><p>The classic practical guide, from prototype to production.</p></a><a class="xr" href="https://arxiv.org/abs/2306.05685" target="_blank" rel="noopener"><span class="xk"><span>Paper</span><span class="t">20 min</span></span><b>Judging LLM-as-a-Judge</b><span class="who">Zheng et al., NeurIPS 2023</span><p>Where AI judges agree with people, and their biases.</p></a><a class="xr" href="https://platform.claude.com/docs/en/build-with-claude/prompt-caching" target="_blank" rel="noopener"><span class="xk"><span>Docs</span><span class="t">15 min</span></span><b>Prompt caching</b><span class="who">Anthropic</span><p>How caching cuts cost, and how to structure prompts so it hits.</p></a><a class="xr" href="https://artificialanalysis.ai/" target="_blank" rel="noopener"><span class="xk"><span>Tool</span><span class="t">10 min</span></span><b>Artificial Analysis</b><span class="who">Independent benchmarks</span><p>Compare models on quality, price and speed side by side.</p></a></div></div>
   </section>
 </main>
 

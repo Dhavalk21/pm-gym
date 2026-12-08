@@ -105,12 +105,6 @@
     </details>
   </section>
 
-  <section id="teach" class="block">
-    <h2>Teach it</h2>
-    <p>If you can explain it simply, you understand it. Your text stays in this browser.</p>
-    <div class="teach-grid" id="teach-ui"></div>
-    <script type="application/json" id="teach-config">{"ask": "A VP says: \"Staged rollouts slow us down. Just launch to everyone on Monday.\" Which reply would you send?", "options": ["\"OK, everyone on Monday.\"", "\"We can still reach everyone this week. Going 5%, then 25%, then 100% costs us two or three days, and means a bug hits 600 customers instead of 12,000, with a one-click way back. That's cheap insurance for a change to how people get paid.\"", "\"We never launch to everyone.\""], "best": 1, "ok": "It respects the urgency, quantifies the cost and the protection, and still ships fast.", "no": "The second one: show that a staged rollout costs days, not weeks, and limits the damage of any bug.", "prompt": "Explain to a teammate how you'd launch a risky change safely.", "checks": [{"k": "stage|gradual|percent|%|canary|small group", "label": "Gradual rollout"}, {"k": "monitor|watch|dashboard|alert|metric", "label": "Watch the signals"}, {"k": "rollback|roll back|flag|switch off|off switch", "label": "A way back"}, {"k": "support|brief|communicat|marketing", "label": "People prepared"}, {"k": "review|learn|postmortem|retro", "label": "Review afterwards"}]}</script>
-  </section>
 
   <section id="check" class="block" style="border-bottom: 0">
     <h2>Mastery check</h2>
@@ -132,6 +126,8 @@
         <li><b>After launch, measure on the agreed window</b> and review without blame.</li>
       </ol>
     </div>
+
+    <div class="shelf-x"><h3>Expert shelf</h3><p>The best free material on this topic, picked so you can go deeper. Each one is from the people who know it best.</p><div class="xs"><a class="xr" href="https://basecamp.com/shapeup" target="_blank" rel="noopener"><span class="xk"><span>Book</span><span class="t">3 hours</span></span><b>Shape Up</b><span class="who">Ryan Singer, Basecamp</span><p>Fixed time, variable scope: a free online book on shaping and shipping.</p></a><a class="xr" href="https://martinfowler.com/articles/feature-toggles.html" target="_blank" rel="noopener"><span class="xk"><span>Article</span><span class="t">30 min</span></span><b>Feature Toggles (aka Feature Flags)</b><span class="who">Pete Hodgson, martinfowler.com</span><p>Separate deploy from release, and keep flags under control.</p></a><a class="xr" href="https://sre.google/sre-book/postmortem-culture/" target="_blank" rel="noopener"><span class="xk"><span>Chapter</span><span class="t">20 min</span></span><b>Postmortem Culture: Learning from Failure</b><span class="who">Google SRE Book</span><p>How to run blameless postmortems that change things.</p></a><a class="xr" href="https://martinfowler.com/bliki/TechnicalDebtQuadrant.html" target="_blank" rel="noopener"><span class="xk"><span>Article</span><span class="t">5 min</span></span><b>Technical Debt Quadrant</b><span class="who">Martin Fowler</span><p>Deliberate or inadvertent, prudent or reckless: four kinds of shortcut.</p></a></div></div>
   </section>
 </main>
 

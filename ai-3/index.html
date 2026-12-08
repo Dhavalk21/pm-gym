@@ -105,12 +105,6 @@
     </details>
   </section>
 
-  <section id="teach" class="block">
-    <h2>Teach it</h2>
-    <p>If you can explain it simply, you understand it. Your text stays in this browser.</p>
-    <div class="teach-grid" id="teach-ui"></div>
-    <script type="application/json" id="teach-config">{"ask": "A stakeholder asks: \"Why can't the agent just do everything? Asking people slows it down.\" Which reply would you send?", "options": ["\"Fine, full access it is.\"", "\"It will do most of the routine work alone: reading invoices, sending approved reminders, matching payments. It asks a person only for things that cost money or can't be undone, like discounts and write-offs, and it can never change bank details. That's fast for nearly all the work, and safe for the rest.\"", "\"Agents are dangerous, so a person should approve every step.\""], "best": 1, "ok": "It matches autonomy to risk, action by action, and explains the trade-off simply.", "no": "The second one: let it act on low-risk work, ask for costly or permanent steps, and forbid the dangerous ones.", "prompt": "Explain to a colleague how you'd make an AI agent safe enough to launch.", "checks": [{"k": "only what|least|access|permission|need", "label": "Least access"}, {"k": "approv|ask a person|human|confirm", "label": "People approve costly steps"}, {"k": "never|forbid|not allowed|block", "label": "Hard limits"}, {"k": "inject|outside|email|instruction", "label": "Prompt injection"}, {"k": "log|undo|audit|see what|transparen", "label": "Visible and reversible"}]}</script>
-  </section>
 
   <section id="check" class="block" style="border-bottom: 0">
     <h2>Mastery check</h2>
@@ -132,6 +126,8 @@
         <li><b>Check fairness, privacy and the EU AI Act early.</b> High-risk rules apply from December 2027; transparency already applies.</li>
       </ol>
     </div>
+
+    <div class="shelf-x"><h3>Expert shelf</h3><p>The best free material on this topic, picked so you can go deeper. Each one is from the people who know it best.</p><div class="xs"><a class="xr" href="https://www.anthropic.com/engineering/building-effective-agents" target="_blank" rel="noopener"><span class="xk"><span>Article</span><span class="t">25 min</span></span><b>Building effective agents</b><span class="who">Anthropic, December 2024</span><p>Workflows vs agents, and five patterns. Read this first.</p></a><a class="xr" href="https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/" target="_blank" rel="noopener"><span class="xk"><span>Article</span><span class="t">15 min</span></span><b>The lethal trifecta for AI agents</b><span class="who">Simon Willison, June 2025</span><p>When prompt injection turns into data theft.</p></a><a class="xr" href="https://artificialintelligenceact.eu/ai-act-explorer/" target="_blank" rel="noopener"><span class="xk"><span>Tool</span><span class="t">20 min</span></span><b>EU AI Act Explorer</b><span class="who">Future of Life Institute</span><p>Browse the Act by article and annex, with summaries.</p></a><a class="xr" href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener"><span class="xk"><span>Framework</span><span class="t">30 min</span></span><b>AI Risk Management Framework</b><span class="who">NIST</span><p>A free structure for AI governance: Govern, Map, Measure, Manage.</p></a></div></div>
   </section>
 </main>
 

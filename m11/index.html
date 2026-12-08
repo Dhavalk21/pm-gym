@@ -105,12 +105,6 @@
     </details>
   </section>
 
-  <section id="teach" class="block">
-    <h2>Teach it</h2>
-    <p>If you can explain it simply, you understand it. Your text stays in this browser.</p>
-    <div class="teach-grid" id="teach-ui"></div>
-    <script type="application/json" id="teach-config">{"ask": "A director says: \"The test came back with p = 0.04. So there's a 96% chance the new version is better, right? Let's ship.\" Which reply would you send?", "options": ["\"Yes, 96% sure. Shipping today.\"", "\"Not quite. p = 0.04 means a result this big would be unusual if the change did nothing. The more useful number is the confidence interval: here +0.5% to +5%, so it's likely a real but possibly small win. It ran the full two weeks and guardrails held, so I'd ship.\"", "\"p-values are meaningless, let's ignore the test.\""], "best": 1, "ok": "It corrects the misunderstanding kindly, points to the interval, and still makes a clear decision.", "no": "The second one: explain what the p-value really says, use the interval, and still decide.", "prompt": "Explain to a stakeholder how to read an A/B test result before deciding.", "checks": [{"k": "random", "label": "Users split at random"}, {"k": "interval|range", "label": "Read the confidence interval"}, {"k": "plan|full|peek|early|duration", "label": "Ran to its planned length"}, {"k": "guardrail|refund|harm", "label": "Check guardrails"}, {"k": "significant|chance|p.value|noise", "label": "Significance and chance"}]}</script>
-  </section>
 
   <section id="check" class="block" style="border-bottom: 0">
     <h2>Mastery check</h2>
@@ -132,6 +126,8 @@
         <li><b>Agree the decision rule in advance,</b> watch for novelty effects, and put ethics first.</li>
       </ol>
     </div>
+
+    <div class="shelf-x"><h3>Expert shelf</h3><p>The best free material on this topic, picked so you can go deeper. Each one is from the people who know it best.</p><div class="xs"><a class="xr" href="https://www.evanmiller.org/how-not-to-run-an-ab-test.html" target="_blank" rel="noopener"><span class="xk"><span>Article</span><span class="t">10 min</span></span><b>How Not To Run an A/B Test</b><span class="who">Evan Miller, 2010</span><p>Why peeking at results inflates false positives.</p></a><a class="xr" href="https://exp-platform.com/hbr-the-surprising-power-of-online-experiments/" target="_blank" rel="noopener"><span class="xk"><span>Article</span><span class="t">25 min</span></span><b>The Surprising Power of Online Experiments</b><span class="who">Ron Kohavi and Stefan Thomke, HBR 2017</span><p>How Microsoft, Amazon and others run experiments at scale.</p></a><a class="xr" href="https://www.library.hbs.edu/working-knowledge/creating-the-experimentation-organization" target="_blank" rel="noopener"><span class="xk"><span>Article</span><span class="t">10 min</span></span><b>Creating the Experimentation Organization</b><span class="who">HBS Working Knowledge</span><p>How Booking.com built a culture of thousands of tests.</p></a><a class="xr" href="https://www.evanmiller.org/ab-testing/sample-size.html" target="_blank" rel="noopener"><span class="xk"><span>Tool</span><span class="t">5 min</span></span><b>Sample Size Calculator</b><span class="who">Evan Miller</span><p>Work out how many users you need before you start.</p></a></div></div>
   </section>
 </main>
 
