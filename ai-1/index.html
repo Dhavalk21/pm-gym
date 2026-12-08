@@ -221,12 +221,6 @@
     </details>
   </section>
 
-  <section id="teach" class="block">
-    <h2>Teach it</h2>
-    <p>If you can explain it simply, you understand it. Your text stays in this browser.</p>
-    <div class="teach-grid" id="teach-ui"></div>
-    <script type="application/json" id="teach-config">{"ask": "A stakeholder asks: \"Why can't we just plug ChatGPT into the website to answer customers?\" Which reply would you send?", "options": ["\"We can, it knows everything.\"", "\"It doesn't know our policies or prices, so it would guess, confidently. We'd give it our own help content to answer from, test it on real questions, and keep refunds and account changes with a person.\"", "\"AI is too risky; let's never use it.\""], "best": 1, "ok": "It names the gap, the fix and where a human stays in the loop.", "no": "The second one: ground it in your own content, test it, and keep high-stakes cases with people.", "prompt": "Explain to a stakeholder what it takes to use AI to answer customers safely.", "checks": [{"k": "doesn.?t know|guess|halluc|plausible|wrong", "label": "Says it can be confidently wrong"}, {"k": "our (own )?(docs|documents|content|policies|data)|retriev|rag|ground", "label": "Grounds it in your own content"}, {"k": "test|eval|check", "label": "Says you'd test it"}, {"k": "human|person|agent|review|approve", "label": "Keeps a person in the loop"}, {"k": "refund|legal|account|price|exact", "label": "Names what AI shouldn't decide"}]}</script>
-  </section>
 
   <section id="check" class="block" style="border-bottom: 0">
     <h2>Mastery check</h2>
@@ -248,6 +242,8 @@
         <li><b>Use AI where input is messy and mistakes are cheap or checked.</b> Use code where answers must be exact.</li>
       </ol>
     </div>
+
+    <div class="shelf-x"><h3>Expert shelf</h3><p>The best free material on this topic, picked so you can go deeper. Each one is from the people who know it best.</p><div class="xs"><a class="xr" href="https://www.3blue1brown.com/lessons/mini-llm" target="_blank" rel="noopener"><span class="xk"><span>Video</span><span class="t">8 min</span></span><b>Large Language Models explained briefly</b><span class="who">3Blue1Brown (Grant Sanderson)</span><p>The clearest short visual explanation of next-word prediction and training.</p></a><a class="xr" href="https://www.youtube.com/watch?v=7xTGNNLPyMI" target="_blank" rel="noopener"><span class="xk"><span>Video</span><span class="t">3.5 hours</span></span><b>Deep Dive into LLMs like ChatGPT</b><span class="who">Andrej Karpathy, February 2025</span><p>The full stack, from internet data to RLHF and reasoning. Watch it in chunks.</p></a><a class="xr" href="https://openai.com/index/why-language-models-hallucinate/" target="_blank" rel="noopener"><span class="xk"><span>Article</span><span class="t">15 min</span></span><b>Why language models hallucinate</b><span class="who">OpenAI, September 2025</span><p>Why models guess, and why the way we score them makes it worse.</p></a><a class="xr" href="https://pair.withgoogle.com/chapter/user-needs/" target="_blank" rel="noopener"><span class="xk"><span>Guide</span><span class="t">30 min</span></span><b>People + AI Guidebook: User Needs</b><span class="who">Google PAIR</span><p>When AI adds value and when it doesn&#x27;t.</p></a></div></div>
   </section>
 </main>
 
